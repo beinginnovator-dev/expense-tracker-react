@@ -1,23 +1,26 @@
 {
-  "name": "expense-tracker-android",
-  "version": "1.0.0",
+  "name": "expense-tracker-react-ts",
   "private": true,
-  "description": "Android packaging for the existing Expense Tracker web app",
+  "version": "1.0.0",
+  "type": "module",
   "scripts": {
-    "copy:web": "node scripts/copy-web.js",
-    "android:init": "npx cap add android",
-    "android:icon": "node scripts/set-android-icon.js",
-    "android:sync": "npm run copy:web && npx cap sync android",
-    "android:open": "npx cap open android",
-    "android:run": "npm run android:sync && npx cap run android",
-    "test:100": "node scripts/test-100-entries.js"
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@capacitor/android": "^8.6.2",
-    "@capacitor/core": "^8.6.2",
-    "@capacitor/app": "^8.0.0"
+    "chart.js": "^4.4.1",
+    "date-fns": "^3.6.0",
+    "lucide-react": "^0.344.0",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.6.2"
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.1"
   }
 }
